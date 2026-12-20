@@ -9,9 +9,9 @@ A small full-stack app for logging a person's blood glucose readings. A user can
 
 ## Screenshots
 
-![Log in](docs/screenshots/login.png)
+![Log in](login.png)
 
-![Dashboard](docs/screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Requirements
 
